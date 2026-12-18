@@ -1,32 +1,229 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
-    <title>bibowrock-sec2</title>
+    <title>bebowrock2nd</title>
     <link href="https://ringvalley7402.github.io/vigilant-bassoon/feed.xml" rel="self" />
     <link href="https://ringvalley7402.github.io/vigilant-bassoon" />
-    <updated>2026-11-23T07:49:08+09:00</updated>
+    <updated>2026-12-17T09:59:17+09:00</updated>
     <author>
-        <name>ringvalley7402</name>
+        <name>はむたろ</name>
     </author>
     <id>https://ringvalley7402.github.io/vigilant-bassoon</id>
 
     <entry>
-        <title>test</title>
+        <title>季報　北上改三～秋刀魚2026</title>
         <author>
-            <name>ringvalley7402</name>
+            <name>はむたろ</name>
         </author>
-        <link href="https://ringvalley7402.github.io/vigilant-bassoon/test/"/>
-        <id>https://ringvalley7402.github.io/vigilant-bassoon/test/</id>
+        <link href="https://ringvalley7402.github.io/vigilant-bassoon/2026sanma.html"/>
+        <id>https://ringvalley7402.github.io/vigilant-bassoon/2026sanma.html</id>
+        <media:content url="https://ringvalley7402.github.io/vigilant-bassoon/media/posts/8/PK-010A1449_TP_V4-2.jpg" medium="image" />
+            <category term="艦これ"/>
+            <category term="2026"/>
 
-        <updated>2026-11-23T07:49:08+09:00</updated>
+        <updated>2026-12-17T09:59:17+09:00</updated>
             <summary type="html">
                 <![CDATA[
-                    test page01
+                        <img src="https://ringvalley7402.github.io/vigilant-bassoon/media/posts/8/PK-010A1449_TP_V4-2.jpg" alt="gyokou01" />
+                    
+  <p>
+    2026/09/10～2026/12/17
+  </p>
+
                 ]]>
             </summary>
-        <content type="html">
-            <![CDATA[
-                <p>test page01</p>
-            ]]>
-        </content>
+        <content></content>
+    </entry>
+    <entry>
+        <title>2026年夏イベ評価</title>
+        <author>
+            <name>はむたろ</name>
+        </author>
+        <link href="https://ringvalley7402.github.io/vigilant-bassoon/2026natsu08.html"/>
+        <id>https://ringvalley7402.github.io/vigilant-bassoon/2026natsu08.html</id>
+            <category term="艦これ"/>
+
+        <updated>2026-12-16T22:35:44+09:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    
+  <p>
+    2026.08.31初出
+  </p>
+
+                ]]>
+            </summary>
+        <content></content>
+    </entry>
+    <entry>
+        <title>E4-5~E5(Last)</title>
+        <author>
+            <name>はむたろ</name>
+        </author>
+        <link href="https://ringvalley7402.github.io/vigilant-bassoon/2026natsu07.html"/>
+        <id>https://ringvalley7402.github.io/vigilant-bassoon/2026natsu07.html</id>
+            <category term="艦これ"/>
+
+        <updated>2026-12-14T21:23:24+09:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    
+  <p>
+    2026.07.28初出。
+  </p>
+
+                ]]>
+            </summary>
+        <content></content>
+    </entry>
+    <entry>
+        <title>E4</title>
+        <author>
+            <name>はむたろ</name>
+        </author>
+        <link href="https://ringvalley7402.github.io/vigilant-bassoon/2026natsu06.html"/>
+        <id>https://ringvalley7402.github.io/vigilant-bassoon/2026natsu06.html</id>
+            <category term="艦これ"/>
+
+        <updated>2026-12-14T21:21:30+09:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    
+  <p>
+    2026.07.26初出
+  </p>
+
+                ]]>
+            </summary>
+        <content></content>
+    </entry>
+    <entry>
+        <title>E3</title>
+        <author>
+            <name>はむたろ</name>
+        </author>
+        <link href="https://ringvalley7402.github.io/vigilant-bassoon/2026natsu05.html"/>
+        <id>https://ringvalley7402.github.io/vigilant-bassoon/2026natsu05.html</id>
+            <category term="艦これ"/>
+
+        <updated>2026-12-14T21:21:03+09:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    
+  <p>
+    2026.07.24初出
+  </p>
+
+                ]]>
+            </summary>
+        <content></content>
+    </entry>
+    <entry>
+        <title>震電任務～E2-3</title>
+        <author>
+            <name>はむたろ</name>
+        </author>
+        <link href="https://ringvalley7402.github.io/vigilant-bassoon/2026natsu04.html"/>
+        <id>https://ringvalley7402.github.io/vigilant-bassoon/2026natsu04.html</id>
+            <category term="艦これ"/>
+
+        <updated>2026-12-14T23:01:40+09:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    
+  <p>
+    2026.07.19初出
+  </p>
+
+                ]]>
+            </summary>
+        <content></content>
+    </entry>
+    <entry>
+        <title>E2-1輸送～E2-3削り</title>
+        <author>
+            <name>はむたろ</name>
+        </author>
+        <link href="https://ringvalley7402.github.io/vigilant-bassoon/2026natsu03.html"/>
+        <id>https://ringvalley7402.github.io/vigilant-bassoon/2026natsu03.html</id>
+            <category term="艦これ"/>
+
+        <updated>2026-12-14T21:14:57+09:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    
+  <p>
+    2026.07.16初出。
+  </p>
+
+                ]]>
+            </summary>
+        <content></content>
+    </entry>
+    <entry>
+        <title>E2-1海域拡張</title>
+        <author>
+            <name>はむたろ</name>
+        </author>
+        <link href="https://ringvalley7402.github.io/vigilant-bassoon/2026natsu02.html"/>
+        <id>https://ringvalley7402.github.io/vigilant-bassoon/2026natsu02.html</id>
+            <category term="艦これ"/>
+
+        <updated>2026-12-14T21:13:15+09:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    
+  <p>
+    2026.07.15初出
+  </p>
+
+                ]]>
+            </summary>
+        <content></content>
+    </entry>
+    <entry>
+        <title>E1</title>
+        <author>
+            <name>はむたろ</name>
+        </author>
+        <link href="https://ringvalley7402.github.io/vigilant-bassoon/2026natsu01.html"/>
+        <id>https://ringvalley7402.github.io/vigilant-bassoon/2026natsu01.html</id>
+            <category term="艦これ"/>
+
+        <updated>2026-12-09T01:43:47+09:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    
+  <p>
+    
+  </p>
+
+  <p>
+    2026.07.15初出。<br>
+  </p>
+
+                ]]>
+            </summary>
+        <content></content>
+    </entry>
+    <entry>
+        <title>読みやすさを考える</title>
+        <author>
+            <name>はむたろ</name>
+        </author>
+        <link href="https://ringvalley7402.github.io/vigilant-bassoon/page03.html"/>
+        <id>https://ringvalley7402.github.io/vigilant-bassoon/page03.html</id>
+            <category term="雑記"/>
+
+        <updated>2026-12-03T06:34:20+09:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    
+  <p>
+    WEBデザインを考えるときに自分が一番見やすい環境で構築することを優先するので環境変化に合わせた対応が逐次必要なのは当たり前すぎて見落としがちな要素ではあります。
+  </p>
+
+                ]]>
+            </summary>
+        <content></content>
     </entry>
 </feed>

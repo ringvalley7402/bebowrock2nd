@@ -1,3 +1,2 @@
 User-agent: *
-Disallow:
-Sitemap: https://ringvalley7402.github.io/vigilant-bassoon/sitemap.xml
+Disallow: /
